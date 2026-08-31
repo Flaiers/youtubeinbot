@@ -1,9 +1,13 @@
+
+
 # [YouTube](https://t.me/YouTubeinChat)
 
 #### The service for download video at YouTube
 <a href="https://www.youtube.com/">
     <img src="https://i.imgur.com/gFdXSau.png" width="330">
 </a>
+
+Start with `/start` in Telegram, use the reply buttons, and send a YouTube link to get download links.
 
 Follow me
 ---------
